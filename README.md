@@ -1,4 +1,4 @@
-# Social Platform Backend
+# SyncSpace Backend
 
 > A modular REST API backend for an X-style social platform where users can publish posts, interact through likes and comments, follow other users, save posts, manage profiles and settings, upload media, and receive notifications.
 
